@@ -21,7 +21,7 @@ cd "auto-image-segmentation/Final Project/src"
 pip install -r requirements.txt
 ```
 
-## Sử dụng
+## Hướng dẫn chạy
 
 ```bash
 python main.py                              # giao diện
