@@ -16,6 +16,8 @@
 ## Cài đặt
 
 ```bash
+git clone https://github.com/phamkhanh2206/auto-image-segmentation.git
+cd "auto-image-segmentation/Final Project/src"
 pip install -r requirements.txt
 ```
 
@@ -54,7 +56,13 @@ Tham số được chọn trên tập tune, tách riêng với tập test.
 python -m unittest discover -s tests
 ```
 
-Để chạy lại đánh giá, tải [dsb2018.zip](https://github.com/stardist/stardist/releases/download/0.1.0/dsb2018.zip), giải nén rồi chạy:
+Để chạy lại đánh giá trên bộ ảnh có sẵn, giải nén `Final Project/dataset.zip` vào thư mục `Final Project`, rồi chạy trong `src`:
+
+```bash
+python -m evaluation.run_eval --data ../dataset --out evaluation/results
+```
+
+Nếu muốn dựng lại bộ ảnh từ đầu, tải [dsb2018.zip](https://github.com/stardist/stardist/releases/download/0.1.0/dsb2018.zip), giải nén rồi chạy:
 
 ```bash
 python -m evaluation.build_dataset --dsb duong_dan/dsb2018 --out dataset
@@ -62,6 +70,8 @@ python -m evaluation.run_eval --data dataset --out evaluation/results
 ```
 
 ## Cấu trúc
+
+`Final Project/dataset.zip` là bộ ảnh đánh giá, `Final Project/result.zip` là kết quả đã chạy. Mã nguồn nằm trong `Final Project/src`:
 
 ```
 main.py         chạy giao diện
