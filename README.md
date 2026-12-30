@@ -4,7 +4,7 @@
 
 Đồ án cuối kỳ môn Thực hành Lập trình DSP (ELT3246), Trường Đại học Công nghệ – ĐHQGHN.
 
-![Giao diện ứng dụng](docs/gui.png)
+![Giao diện ứng dụng](gui.png)
 
 ## Tính năng
 
