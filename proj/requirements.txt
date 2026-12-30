@@ -1,0 +1,6 @@
+numpy
+scipy
+opencv-python
+scikit-image
+PySide6
+matplotlib
